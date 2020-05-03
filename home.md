@@ -1,4 +1,4 @@
-### Goals
+## Goals
 
 Мы хотим сделать социальный сервис по управлению  услугами ЖКХ и общению внутри дома. 
 Это веб сервис с мобильной версией, а дальше мобильное приложение.
@@ -7,18 +7,18 @@
 
 Также мы планируем сделать админ панель, но не в рамках хакатона. В админ панеле будут основные настройки по планеровки дома, взаимодействию с партнерами и информированию жильцов дома.
 
-### Team
+## Team
 
-- Ирина - Project Manger
-- Вадим - Backend Developer
-- Альберт - Backend Devrloper
-- Иван - Backend Devrloper
-- Антон - Frontend Developer
+- [Ирина](https://github.com/Hodzhaeva) - Project Manger
+- [Вадим](https://github.com/abri-k) - Backend Developer
+- [Альберт](https://github.com/ProstoA) - Backend Devrloper
+- [Иван](https://github.com/QviNSteN) - Backend Devrloper
+- [Антон](https://github.com/ArtNekki) - Frontend Developer
 
-### UI/UX
+## UI/UX
 
 - [sketch](ui-sketch)
 
 - [colors](colors)
 
-### Architecture
+## Architecture
