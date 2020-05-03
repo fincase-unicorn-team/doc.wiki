@@ -1,4 +1,4 @@
-### [home](home)
+### HOME
 ### UI/UX
-[sketch](sketch)
-[colors](colors)
+- [sketch](sketch)
+- [colors](colors)
