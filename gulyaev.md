@@ -1,0 +1,1 @@
+![mitdLeW7ZdU](gulyaev.assets/mitdLeW7ZdU.jpg)
