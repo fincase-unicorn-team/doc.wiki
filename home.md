@@ -7,6 +7,14 @@
 
 Также мы планируем сделать админ панель, но не в рамках хакатона. В админ панеле будут основные настройки по планеровки дома, взаимодействию с партнерами и информированию жильцов дома.
 
+### Team
+
+- Ирина - Project Manger
+- Вадим - Backend Developer
+- Альберт - Backend Devrloper
+- Иван - Backend Devrloper
+- Антон - Frontend Developer
+
 ### UI/UX
 
 - [sketch](ui-sketch)
