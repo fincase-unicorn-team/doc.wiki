@@ -12,13 +12,13 @@
 - [Ирина](https://github.com/Hodzhaeva) - Project Manger
 - [Вадим](https://github.com/abri-k) - Backend Developer
 - [Альберт](https://github.com/ProstoA) - Backend Devrloper
-- [Иван](https://github.com/QviNSteN) - Backend Devrloper ([главный единорожка](fun/gulyaev))
+- [Иван](https://github.com/QviNSteN) - Backend Devrloper ([главный единорожка](gulyaev))
 - [Антон](https://github.com/ArtNekki) - Frontend Developer
 
 ## UI/UX
 
-- [sketch](ui-ux/sketch)
+- [sketch](sketch)
 
-- [colors](ui-ux/colors)
+- [colors](colors)
 
 ## Architecture
