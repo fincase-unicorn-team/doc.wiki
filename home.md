@@ -41,5 +41,5 @@
 - Профили пользователя + Настройки расписания для помощи (личный кабинет) - Иван
 - Новостная лента (общий чат) - Иван
 - Взаимопомощь - Иван
-- Уведомления - Альберт
-- Сервисы (услуги) + админка - Альберт
+- [Уведомления](https://github.com/fincase-unicorn-team/notification-service) - Альберт
+- [Сервисы (услуги)](https://github.com/fincase-unicorn-team/market-service) + [админка](https://github.com/fincase-unicorn-team/market-web) - Альберт
